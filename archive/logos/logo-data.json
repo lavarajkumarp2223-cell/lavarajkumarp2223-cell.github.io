@@ -1,0 +1,382 @@
+[
+  {
+    "id": "apmc",
+    "title": "APMC",
+    "brand": "APMC",
+    "category": "Logos",
+    "src": "/archive/logos/selected-01-apmc.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "APMC-logo_2.jpg"
+  },
+  {
+    "id": "ftakeoff",
+    "title": "Ftakeoff",
+    "brand": "Ftakeoff",
+    "category": "Logos",
+    "src": "/archive/logos/selected-02-ftakeoff.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Ftakeoff_logo_final(purple).png"
+  },
+  {
+    "id": "idsps",
+    "title": "IDSPS",
+    "brand": "IDSPS",
+    "category": "Logos",
+    "src": "/archive/logos/selected-03-idsps.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "IDSPS-logo_High-Resolution_1.0.png"
+  },
+  {
+    "id": "rccm",
+    "title": "RCCM",
+    "brand": "RCCM",
+    "category": "Logos",
+    "src": "/archive/logos/selected-04-rccm.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "RCCM-logo.png"
+  },
+  {
+    "id": "the-range-women-s-health-services",
+    "title": "The Range Women’s Health Services",
+    "brand": "The Range Women’s Health Services",
+    "category": "Logos",
+    "src": "/archive/logos/selected-05-the-range-women-s-health-services.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "The-Range-Women’s-Health-Services_Logo_0.1.jpg"
+  },
+  {
+    "id": "5-feast",
+    "title": "5 Feast",
+    "brand": "5 Feast",
+    "category": "Logos",
+    "src": "/archive/logos/selected-06-5-feast.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "5-feast-logo.png"
+  },
+  {
+    "id": "agile-navic",
+    "title": "Agile NavIC",
+    "brand": "Agile NavIC",
+    "category": "Logos",
+    "src": "/archive/logos/selected-07-agile-navic.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Agile-navic_logo_final(31-12-22).png"
+  },
+  {
+    "id": "ai-circle",
+    "title": "AI Circle",
+    "brand": "AI Circle",
+    "category": "Logos",
+    "src": "/archive/logos/selected-08-ai-circle.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "AI-Circle_logo_4k.png"
+  },
+  {
+    "id": "andhrapreneurs",
+    "title": "AndhraPreneurs",
+    "brand": "AndhraPreneurs",
+    "category": "Logos",
+    "src": "/archive/logos/selected-09-andhrapreneurs.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "AndhraPreneurs_Logo_without BG.png"
+  },
+  {
+    "id": "ap-angels",
+    "title": "AP Angels",
+    "brand": "AP Angels",
+    "category": "Logos",
+    "src": "/archive/logos/selected-10-ap-angels.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "ap-angels-final-logo-without-bg.png"
+  },
+  {
+    "id": "apdtin",
+    "title": "APDTIN",
+    "brand": "APDTIN",
+    "category": "Logos",
+    "src": "/archive/logos/selected-11-apdtin.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "APDTIN-Logo-With-Full-Text.png"
+  },
+  {
+    "id": "apdts-26",
+    "title": "APDTS 26",
+    "brand": "APDTS 26",
+    "category": "Logos",
+    "src": "/archive/logos/selected-12-apdts-26.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "APDTS_26-logo.png"
+  },
+  {
+    "id": "ap-innovators-summit",
+    "title": "AP Innovators Summit",
+    "brand": "AP Innovators Summit",
+    "category": "Logos",
+    "src": "/archive/logos/selected-13-ap-innovators-summit.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "AP-Innovators-Summit_Logo.png"
+  },
+  {
+    "id": "ap-startup",
+    "title": "AP Startup",
+    "brand": "AP Startup",
+    "category": "Logos",
+    "src": "/archive/logos/selected-14-ap-startup.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "AP_Startup_logo_Creating-Value-Through-Innovation_Without_BG.png"
+  },
+  {
+    "id": "career-builder",
+    "title": "Career Builder",
+    "brand": "Career Builder",
+    "category": "Logos",
+    "src": "/archive/logos/selected-15-career-builder.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Career_Builder_logo_4k(1june2023).png"
+  },
+  {
+    "id": "cognetix",
+    "title": "Cognetix",
+    "brand": "Cognetix",
+    "category": "Logos",
+    "src": "/archive/logos/selected-16-cognetix.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Cognetix_logo_4k.png"
+  },
+  {
+    "id": "deepforge",
+    "title": "DeepForge",
+    "brand": "DeepForge",
+    "category": "Logos",
+    "src": "/archive/logos/selected-17-deepforge.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DeepForge_Logo_4k.png"
+  },
+  {
+    "id": "deeptech-nexus",
+    "title": "DeepTech Nexus",
+    "brand": "DeepTech Nexus",
+    "category": "Logos",
+    "src": "/archive/logos/selected-18-deeptech-nexus.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DeepTech-Nexus-Logo.jpg"
+  },
+  {
+    "id": "deeptech-summits",
+    "title": "DeepTech Summits",
+    "brand": "DeepTech Summits",
+    "category": "Logos",
+    "src": "/archive/logos/selected-19-deeptech-summits.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DeepTech-Summits_logo_with-caption.png"
+  },
+  {
+    "id": "ai-cloud-summit",
+    "title": "AI & Cloud Summit",
+    "brand": "AI & Cloud Summit",
+    "category": "Logos",
+    "src": "/archive/logos/selected-20-ai-cloud-summit.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DTS_AI-&-Cloud-Summit_logo_4k.png"
+  },
+  {
+    "id": "deeptech-global",
+    "title": "DeepTech Global",
+    "brand": "DeepTech Global",
+    "category": "Logos",
+    "src": "/archive/logos/selected-21-deeptech-global.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DeepTech_Global_logo_4k.png"
+  },
+  {
+    "id": "dtnf",
+    "title": "DTNF",
+    "brand": "DTNF",
+    "category": "Logos",
+    "src": "/archive/logos/selected-22-dtnf.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "DTNF_logo_full_4k.png"
+  },
+  {
+    "id": "expert-series",
+    "title": "Expert Series",
+    "brand": "Expert Series",
+    "category": "Logos",
+    "src": "/archive/logos/selected-23-expert-series.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Expert-series-logo.png"
+  },
+  {
+    "id": "finact-360",
+    "title": "FinAct 360",
+    "brand": "FinAct 360",
+    "category": "Logos",
+    "src": "/archive/logos/selected-24-finact-360.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "FinAct-360_logo_4k.png"
+  },
+  {
+    "id": "fusion-ai-summit",
+    "title": "Fusion AI Summit",
+    "brand": "Fusion AI Summit",
+    "category": "Logos",
+    "src": "/archive/logos/selected-25-fusion-ai-summit.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Fusion-AI-Summit_Logo_2.0.png"
+  },
+  {
+    "id": "ai-fusion-summit-kakinada",
+    "title": "AI Fusion Summit Kakinada",
+    "brand": "AI Fusion Summit Kakinada",
+    "category": "Logos",
+    "src": "/archive/logos/selected-26-ai-fusion-summit-kakinada.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "AI-Fusion_Summit_Kakinada_Logo_0.1.png"
+  },
+  {
+    "id": "industry-immersion-program",
+    "title": "Industry Immersion Program",
+    "brand": "Industry Immersion Program",
+    "category": "Logos",
+    "src": "/archive/logos/selected-27-industry-immersion-program.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Industry-Immersion-Program_logo_02.png"
+  },
+  {
+    "id": "industry-deck",
+    "title": "Industry Deck",
+    "brand": "Industry Deck",
+    "category": "Logos",
+    "src": "/archive/logos/selected-28-industry-deck.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Industry_deck_logo_08-22_Final.png"
+  },
+  {
+    "id": "infinity-vizag",
+    "title": "Infinity Vizag",
+    "brand": "Infinity Vizag",
+    "category": "Logos",
+    "src": "/archive/logos/selected-29-infinity-vizag.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Infinity_vizag_logo_Without-_Bg(17-11-22).png"
+  },
+  {
+    "id": "innosmart",
+    "title": "InnoSmart",
+    "brand": "InnoSmart",
+    "category": "Logos",
+    "src": "/archive/logos/selected-30-innosmart.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "InnoSmart__4K_logo.png"
+  },
+  {
+    "id": "iot-summit-26",
+    "title": "IoT Summit 26",
+    "brand": "IoT Summit 26",
+    "category": "Logos",
+    "src": "/archive/logos/selected-31-iot-summit-26.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "IOTs-26-logo.png"
+  },
+  {
+    "id": "krisaan",
+    "title": "Krisaan",
+    "brand": "Krisaan",
+    "category": "Logos",
+    "src": "/archive/logos/selected-32-krisaan.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Krisaan-Final(without_bg).png"
+  },
+  {
+    "id": "my-first-job",
+    "title": "My First Job",
+    "brand": "My First Job",
+    "category": "Logos",
+    "src": "/archive/logos/selected-33-my-first-job.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "My_First_job_Final_Logo.png"
+  },
+  {
+    "id": "naipunya",
+    "title": "Naipunya",
+    "brand": "Naipunya",
+    "category": "Logos",
+    "src": "/archive/logos/selected-34-naipunya.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Naipunya_Logo_Updated.png"
+  },
+  {
+    "id": "nexlearn",
+    "title": "Nexlearn",
+    "brand": "Nexlearn",
+    "category": "Logos",
+    "src": "/archive/logos/selected-35-nexlearn.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "nexlearn-logo-without-bg (2).png"
+  },
+  {
+    "id": "nkiits",
+    "title": "nkiits",
+    "brand": "nkiits",
+    "category": "Logos",
+    "src": "/archive/logos/selected-36-nkiits.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "nkiits_logo_4k.png"
+  },
+  {
+    "id": "precious-donor",
+    "title": "Precious Donor",
+    "brand": "Precious Donor",
+    "category": "Logos",
+    "src": "/archive/logos/selected-37-precious-donor.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "Precious-Donor_logo_4k.png"
+  },
+  {
+    "id": "precious-connect",
+    "title": "Precious Connect",
+    "brand": "Precious Connect",
+    "category": "Logos",
+    "src": "/archive/logos/selected-38-precious-connect.webp",
+    "width": 1440,
+    "height": 1050,
+    "filename": "P2C_logo_New.png"
+  }
+]

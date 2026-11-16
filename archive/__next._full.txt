@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-fc3b64d9ff4a32a7.js"
+3:"static/chunks/app/layout-0e0caa24e24be8bd.js"
+4:I[3297,["500","$2","177","$3"],"Header"]
+5:I[8889,["500","$2","177","$3"],"PortfolioMotion"]
+6:I[7121,[],""]
+7:"static/chunks/app/error-68c57e27d8cca4c6.js"
+8:I[7267,["39","$7"],"default"]
+9:I[4581,[],""]
+a:"static/chunks/423-6875de75f584bba3.js"
+b:"static/chunks/642-daf15319962cd668.js"
+c:"static/chunks/865-b6ea072e99a8c6da.js"
+d:"static/chunks/app/page-ef302ad4e5041c73.js"
+e:I[8500,["500","$2","423","$a","642","$b","865","$c","974","$d"],""]
+f:I[9596,["500","$2","177","$3"],"Reveals"]
+13:"$Sreact.suspense"
+14:"static/chunks/app/archive/page-e9cb0a591019d19d.js"
+15:I[7406,["500","$2","423","$a","635","$14"],"StudioArchive"]
+16:I[484,[],"OutletBoundary"]
+18:"ViewportBoundary"
+19:I[484,[],"$18"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+1e:I[7123,[],"default",1]
+:HL["/_next/static/css/bae7ca52ee3e0ff1.css","style"]
+:HL["/_next/static/css/d403869515a7c367.css","style"]
+11:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"studio-directory archive-directory","children":[["$","div",null,{"className":"studio-shell studio-intro","children":[["$","p",null,{"className":"studio-eyebrow","children":"Graphic design & event production"}],["$","h1",null,{"className":"studio-title","children":["Design",["$","br",null,{}],["$","em",null,{"children":"archive."}]]}],["$","p",null,{"className":"studio-lede","children":[98," artworks and ",38," selected logos. Open any piece for a closer look."]}]]}],["$","$13",null,{"fallback":["$","p",null,{"className":"studio-shell","children":"Loading artwork…"}],"children":["$","$L15",null,{}]}]]}],null,["$","$L16",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":"archive","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
+0:{"P":null,"c":["","archive",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/bae7ca52ee3e0ff1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d403869515a7c367.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":null,"template":["$","div",null,{"className":"studio-page","children":["$","$L9",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","main",null,{"id":"main","className":"not-found section-pad","children":[["$","span",null,{"className":"section-label","children":"404 / A SMALL DETOUR"}],["$","h1",null,{"children":["This page",["$","br",null,{}],"isn’t here",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":"There’s plenty of work to explore back at the portfolio."}],["$","$Le",null,{"className":"button button-primary","href":"/","children":"Back to the portfolio ↗"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"studio-footer studio-shell","children":[["$","$Le",null,{"href":"/","className":"studio-mark","aria-label":"Lava homepage","children":["LAVA",["$","span",null,{"children":"."}]]}],["$","span",null,{"children":"© 2026 Lavakumar Setti"}],["$","a",null,{"className":"footer-phone","href":"tel:+917661907426","children":"+91 7661907426"}],["$","a",null,{"href":"#top","children":"Back to top ↑"}]]}],["$","$Lf",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"d9yROhLKXEeNSvDAbigRj"}
+11:C
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#100c14"}]]
+1f:I[6869,[],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Design archive — Lava"}],["$","meta","1",{"name":"description","content":"Lavakumar is a multidisciplinary creative designer and web developer working across brand identity, visual communication, WordPress, digital experiences and motion."}],["$","meta","2",{"property":"og:title","content":"Lava — Designing ideas. Building digital experiences."}],["$","meta","3",{"property":"og:description","content":"Selected design, web, branding and creative technology work by Lavakumar."}],["$","meta","4",{"property":"og:image","content":"https://lavarajkumarp2223-cell.github.io/opengraph-image.png?4ad237b022f6d74d"}],["$","meta","5",{"property":"og:image:type","content":"image/png"}],["$","meta","6",{"property":"og:image:width","content":"1200"}],["$","meta","7",{"property":"og:image:height","content":"630"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Lava — Creative Designer & Web Developer"}],["$","meta","11",{"name":"twitter:description","content":"Selected design, web, branding and creative technology work by Lavakumar."}],["$","meta","12",{"name":"twitter:image","content":"https://lavarajkumarp2223-cell.github.io/opengraph-image.png?4ad237b022f6d74d"}],["$","meta","13",{"name":"twitter:image:type","content":"image/png"}],["$","meta","14",{"name":"twitter:image:width","content":"1200"}],["$","meta","15",{"name":"twitter:image:height","content":"630"}],["$","link","16",{"rel":"icon","href":"/icon.svg?bae6e8589f871907","type":"image/svg+xml","sizes":"any"}],["$","$L1f","17",{}]]

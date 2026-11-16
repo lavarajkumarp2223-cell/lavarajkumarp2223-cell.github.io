@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "talent-ap-hackathon-poster",
+    "title": "Talent AP — Mega Hackathon campaign",
+    "category": "Posters",
+    "project": "Talent AP",
+    "caption": "The event’s main campaign poster for the October 2026 hackathon.",
+    "src": "/archive/graphics/talent-ap-hackathon-poster.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "ieee-idsps-conference-poster",
+    "title": "IEEE IDSPS — Conference campaign poster",
+    "category": "Posters",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Conference campaign artwork built around the semiconductor-to-systems theme.",
+    "src": "/archive/graphics/ieee-idsps-conference-poster.webp",
+    "width": 1024,
+    "height": 1592
+  },
+  {
+    "id": "naipunya-brand-banner",
+    "title": "Naipunya — Building Talent banner",
+    "category": "Banners",
+    "project": "Naipunya",
+    "caption": "Social campaign cover for the Naipunya talent initiative.",
+    "src": "/archive/graphics/naipunya-brand-banner.webp",
+    "width": 1850,
+    "height": 616
+  },
+  {
+    "id": "talent-ap-hackathon-photo-booth",
+    "title": "Talent AP — Mega Hackathon photo booth",
+    "category": "Event Production",
+    "project": "Talent AP",
+    "caption": "Branded photo booth panel with a central cutout for attendee photos.",
+    "src": "/archive/graphics/talent-ap-hackathon-photo-booth.webp",
+    "width": 1387,
+    "height": 1850
+  },
+  {
+    "id": "iot-summit-booklet",
+    "title": "IoT Summit 2026 — Event Booklet",
+    "category": "Brochures",
+    "project": "IoT Summit 2026",
+    "src": "/archive/brochures/iot-summit-booklet/page-01.webp",
+    "width": 1254,
+    "height": 1760,
+    "brochureId": "iot-summit-booklet"
+  },
+  {
+    "id": "talent-ap-ai-circle",
+    "title": "Talent AP — AI Circle meetup",
+    "category": "Flyers",
+    "project": "Talent AP",
+    "caption": "Campaign flyer for the AI Circle community meetup.",
+    "src": "/archive/graphics/talent-ap-ai-circle.webp",
+    "width": 1024,
+    "height": 1560
+  },
+  {
+    "id": "ai-impact-summit",
+    "title": "AI Impact Summit — AI Titans in India",
+    "category": "Flyers",
+    "project": "AI Impact Summit",
+    "caption": "Speaker-led campaign artwork for the AI Impact Summit.",
+    "src": "/archive/graphics/ai-impact-summit.webp",
+    "width": 1240,
+    "height": 1706
+  },
+  {
+    "id": "idsps-advanced-packaging",
+    "title": "IEEE IDSPS — Why Advanced Packaging Matters",
+    "category": "Posters",
+    "project": "IEEE IDSPS",
+    "caption": "Editorial graphic explaining advanced semiconductor packaging.",
+    "src": "/archive/graphics/idsps-advanced-packaging.webp",
+    "width": 1223,
+    "height": 1850
+  },
+  {
+    "id": "aifkkd26-registration",
+    "title": "AI Fusion Kakinada 2026 — Registration campaign",
+    "category": "Posters",
+    "project": "AI Fusion Kakinada 2026",
+    "caption": "Promotional art for the registration announcement.",
+    "src": "/archive/graphics/aifkkd26-registration.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "idsps-industry-consortium-banner",
+    "title": "IEEE IDSPS — Industry consortium banner",
+    "category": "Banners",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Wide event banner for the industry consortium meeting.",
+    "src": "/archive/graphics/idsps-industry-consortium-banner.webp",
+    "width": 1850,
+    "height": 769
+  },
+  {
+    "id": "fusion25-teaser-campaign",
+    "title": "Fusion AI Summit 2025 — Launch teaser",
+    "category": "Posters",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Pre-launch campaign artwork built around a glowing teal motif.",
+    "src": "/archive/graphics/fusion25-teaser-campaign.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "tap-hackathon-standee",
+    "title": "Talent AP — Hackathon welcome standee",
+    "category": "Event Production",
+    "project": "Talent AP",
+    "caption": "Large-format welcome signage designed for the hackathon venue.",
+    "src": "/archive/graphics/tap-hackathon-standee.webp",
+    "width": 1850,
+    "height": 1850
+  },
+  {
+    "id": "aifkkd25-campaign-poster",
+    "title": "AI Fusion Kakinada 2025 — Campaign poster",
+    "category": "Posters",
+    "project": "AI Fusion Kakinada 2025",
+    "caption": "Regional event campaign artwork for the first Kakinada edition.",
+    "src": "/archive/graphics/aifkkd25-campaign-poster.webp",
+    "width": 1850,
+    "height": 1057
+  },
+  {
+    "id": "apdti-recruitathon",
+    "title": "APDTI Network — LinkedIn Recruitathon",
+    "category": "Flyers",
+    "project": "APDTI Network",
+    "caption": "Recruitment event campaign flyer.",
+    "src": "/archive/graphics/apdti-recruitathon.webp",
+    "width": 1240,
+    "height": 1834
+  },
+  {
+    "id": "apdts26-badge-lanyard",
+    "title": "APDTS 2026 — Delegate badge & lanyard",
+    "category": "Print Mockups",
+    "project": "AP Digital Technology Summit",
+    "caption": "Delegate badge with the original branded lanyard artwork.",
+    "src": "/archive/print-mockups/apdts26-badge-lanyard.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "apdts-innovation-summits",
+    "title": "APDTS 2026 — Joint summit announcement",
+    "category": "Posters",
+    "project": "AP Digital Technology Summit 2026",
+    "caption": "Announcement artwork for the Digital Technology Summit and AP Innovators Summit.",
+    "src": "/archive/graphics/apdts-innovation-summits.webp",
+    "width": 1850,
+    "height": 1237
+  },
+  {
+    "id": "fusion26-social-banner",
+    "title": "Fusion AI Summit 2026 — Social banner",
+    "category": "Banners",
+    "project": "Fusion AI Summit 2026",
+    "caption": "Wide social campaign artwork for the second Fusion AI Summit.",
+    "src": "/archive/graphics/fusion26-social-banner.webp",
+    "width": 1850,
+    "height": 616
+  },
+  {
+    "id": "aifkkd25-booklet",
+    "title": "AI Fusion Kakinada 2025 — Booklet cover",
+    "category": "Event Production",
+    "project": "AI Fusion Kakinada 2025",
+    "caption": "Cover artwork for the first Kakinada summit’s print booklet.",
+    "src": "/archive/graphics/aifkkd25-booklet.webp",
+    "width": 1349,
+    "height": 1850
+  },
+  {
+    "id": "fusion-event-scribble-pads",
+    "title": "Fusion AI — Scribble pads",
+    "category": "Print Mockups",
+    "project": "Fusion AI Summit 2025 & AI Fusion Kakinada 2025",
+    "caption": "Writing pad covers for the two Fusion AI events, shown as bound stationery.",
+    "src": "/archive/print-mockups/fusion-event-scribble-pads.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "ftakeoff-joy-of-taste",
+    "title": "Ftakeoff — The Joy of Taste",
+    "category": "Banners",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-joy-of-taste.webp",
+    "width": 1920,
+    "height": 768,
+    "treatment": "AI concept",
+    "caption": "Wide e-commerce banner concept featuring the Tulasi and Lemon Enhancer variants."
+  },
+  {
+    "id": "ftakeoff-mobile-banner",
+    "title": "Ftakeoff — Mobile campaign banner",
+    "category": "Banners",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-mobile-banner.webp",
+    "width": 1920,
+    "height": 768,
+    "treatment": "AI concept",
+    "caption": "Landscape mobile campaign concept with two Ftakeoff phone mockups."
+  },
+  {
+    "id": "ftakeoff-enhancer",
+    "title": "Ftakeoff — Enhancer product poster",
+    "category": "Posters",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-enhancer.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Saffron product poster concept for the Tulasi Enhancer jar."
+  },
+  {
+    "id": "fusion25-credentials",
+    "title": "Fusion AI Summit 2025 — Credential set",
+    "category": "Print Mockups",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Delegate, speaker, and organizer badges presented together.",
+    "src": "/archive/print-mockups/fusion25-credentials.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "ftakeoff-shiner",
+    "title": "Ftakeoff — 7-Shiner product poster",
+    "category": "Posters",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-shiner.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Magenta and gold product poster concept based on the original sachet artwork."
+  },
+  {
+    "id": "ftakeoff-mobile-poster",
+    "title": "Ftakeoff — Mobile app poster",
+    "category": "Posters",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-mobile-poster.webp",
+    "width": 1254,
+    "height": 1254,
+    "treatment": "AI concept",
+    "caption": "Square campaign concept using the original mobile poster as a reference."
+  },
+  {
+    "id": "ftakeoff-strawberry",
+    "title": "Ftakeoff — Strawberry flavour flyer",
+    "category": "Flyers",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-strawberry.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Product flyer concept pairing the purple sachet design with strawberry imagery."
+  },
+  {
+    "id": "ftakeoff-tulasi",
+    "title": "Ftakeoff — Tulasi flavour flyer",
+    "category": "Flyers",
+    "project": "Ftakeoff",
+    "src": "/archive/campaign/ftakeoff-tulasi.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Botanical product flyer concept for the Tulasi Enhancer variant."
+  },
+  {
+    "id": "apdts-concourse",
+    "title": "APDTS — Concourse lightbox",
+    "category": "Mockups",
+    "project": "AP Digital Technology Summit",
+    "src": "/archive/presentation/apdts-concourse.webp",
+    "width": 1536,
+    "height": 1024,
+    "treatment": "AI mockup",
+    "caption": "Illustrative venue mockup using the original summit artwork."
+  },
+  {
+    "id": "fusion-poster",
+    "title": "Fusion AI Summit 2026 — Campaign poster",
+    "category": "Posters",
+    "project": "Fusion AI Summit",
+    "src": "/archive/graphics/fais26-campaign-poster.webp",
+    "width": 1273,
+    "height": 1800
+  },
+  {
+    "id": "deepforge-stationery",
+    "title": "DeepForge — Print identity",
+    "category": "Mockups",
+    "project": "DeepForge",
+    "src": "/archive/presentation/deepforge-stationery.webp",
+    "width": 1536,
+    "height": 1024,
+    "treatment": "AI mockup",
+    "caption": "Illustrative booklet and business card mockup featuring the original DeepForge mark."
+  },
+  {
+    "id": "apdts-poster-study",
+    "title": "APDTS — Silicon poster study",
+    "category": "Posters",
+    "project": "AP Digital Technology Summit",
+    "src": "/archive/presentation/apdts-poster-study.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Alternate poster concept for portfolio review."
+  },
+  {
+    "id": "talentap-brochure",
+    "title": "TalentAP — Brochure presentation",
+    "category": "Mockups",
+    "project": "TalentAP",
+    "src": "/archive/presentation/talentap-brochure.webp",
+    "width": 1536,
+    "height": 1024,
+    "treatment": "AI mockup",
+    "caption": "Illustrative print mockup using the original TalentAP brochure cover.",
+    "brochureId": "talentap-brochure-original"
+  },
+  {
+    "id": "ai-immersion-study",
+    "title": "AI Immersion — Editorial poster study",
+    "category": "Posters",
+    "project": "AI Immersion Program",
+    "src": "/archive/presentation/ai-immersion-study.webp",
+    "width": 1122,
+    "height": 1402,
+    "treatment": "AI concept",
+    "caption": "Alternate editorial design based on the March 2025 program."
+  },
+  {
+    "title": "Fusion AI Summit — Venue presentation mockup",
+    "category": "Mockups",
+    "project": "Fusion AI Summit 26",
+    "src": "/images/fais-production-mockup.webp",
+    "width": 1536,
+    "height": 1024,
+    "caption": "AI-generated venue presentation using Lava’s original event designs.",
+    "id": "fusion-venue",
+    "treatment": "AI mockup"
+  },
+  {
+    "title": "Andhra Pradesh Digital Technology Summit 26",
+    "category": "Posters",
+    "project": "APDTS 26",
+    "src": "/archive/graphics/062-andhra-pradesh-digital-technology-summit-26.webp",
+    "width": 1800,
+    "height": 1204,
+    "originalWidth": 3588,
+    "originalHeight": 2400
+  },
+  {
+    "title": "IT and GCC Investment Roadshows",
+    "category": "Posters",
+    "project": "AP DTI",
+    "src": "/archive/graphics/050-it-and-gcc-investment-roadshows.webp",
+    "width": 1273,
+    "height": 1800,
+    "originalWidth": 2480,
+    "originalHeight": 3508
+  },
+  {
+    "title": "Ratan Tata Innovation Hub",
+    "category": "Posters",
+    "project": "AP Startups",
+    "src": "/archive/graphics/051-ratan-tata-innovation-hub.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "Sattva and Cognizant — Coming to Vizag",
+    "category": "Posters",
+    "project": "APDTI Network",
+    "src": "/archive/graphics/056-sattva-and-cognizant-coming-to-vizag.webp",
+    "width": 1800,
+    "height": 956,
+    "originalWidth": 3765,
+    "originalHeight": 2000
+  },
+  {
+    "title": "Naipunya Andhra",
+    "category": "Posters",
+    "project": "APDTI Network",
+    "src": "/archive/graphics/005-naipunya-andhra.webp",
+    "width": 1800,
+    "height": 1026,
+    "originalWidth": 3509,
+    "originalHeight": 2000
+  },
+  {
+    "title": "AI Immersion Week",
+    "category": "Flyers",
+    "project": "APDTI Network",
+    "src": "/archive/graphics/052-ai-immersion-week.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "Semiconductors — Expert Talk",
+    "category": "Flyers",
+    "project": "APDTI Network",
+    "src": "/archive/graphics/053-semiconductors-expert-talk.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "Make 2026 Your Career Launch Year",
+    "category": "Flyers",
+    "project": "NKXGEN AI",
+    "src": "/archive/graphics/031-make-2026-your-career-launch-year.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "Phytech FutureTech Workshop",
+    "category": "Flyers",
+    "project": "DeepTech Global",
+    "src": "/archive/graphics/058-phytech-futuretech-workshop.webp",
+    "width": 1206,
+    "height": 1800,
+    "originalWidth": 1240,
+    "originalHeight": 1850
+  },
+  {
+    "title": "A Game Changer for AP Startups",
+    "category": "Flyers",
+    "project": "AP DTI",
+    "src": "/archive/graphics/049-a-game-changer-for-ap-startups.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "Unlock the Power of CRM for Your NGO",
+    "category": "Flyers",
+    "project": "Precious Donor",
+    "src": "/archive/graphics/047-unlock-the-power-of-crm-for-your-ngo.webp",
+    "width": 1240,
+    "height": 1748,
+    "originalWidth": 1240,
+    "originalHeight": 1748
+  },
+  {
+    "title": "DeepTech Focus Areas",
+    "category": "Banners",
+    "project": "DeepTech Global",
+    "src": "/archive/graphics/011-deeptech-focus-areas.webp",
+    "width": 1800,
+    "height": 600,
+    "originalWidth": 2500,
+    "originalHeight": 833
+  },
+  {
+    "title": "AI Trends Driving Innovation",
+    "category": "Banners",
+    "project": "AI Fusion",
+    "src": "/archive/graphics/002-ai-trends-driving-innovation.webp",
+    "width": 1800,
+    "height": 956,
+    "originalWidth": 3765,
+    "originalHeight": 2000
+  },
+  {
+    "title": "A Connected Technology Ecosystem",
+    "category": "Banners",
+    "project": "DeepTech Naipunya Foundation",
+    "src": "/archive/graphics/010-a-connected-technology-ecosystem.webp",
+    "width": 1800,
+    "height": 600,
+    "originalWidth": 2500,
+    "originalHeight": 833
+  },
+  {
+    "title": "Fusion AI Summit — VIP Backdrop",
+    "category": "Event Production",
+    "project": "Fusion AI Summit 26",
+    "src": "/archive/graphics/073-fusion-ai-summit-vip-backdrop.webp",
+    "width": 1800,
+    "height": 1029,
+    "originalWidth": 7000,
+    "originalHeight": 4000
+  },
+  {
+    "title": "Fusion AI Summit — Entrance Arch",
+    "category": "Event Production",
+    "project": "Fusion AI Summit 26",
+    "src": "/archive/graphics/070-fusion-ai-summit-entrance-arch.webp",
+    "width": 540,
+    "height": 1800,
+    "originalWidth": 1500,
+    "originalHeight": 5000
+  },
+  {
+    "title": "Fusion AI Summit — Podium",
+    "category": "Event Production",
+    "project": "Fusion AI Summit 26",
+    "src": "/archive/graphics/071-fusion-ai-summit-podium.webp",
+    "width": 900,
+    "height": 1800,
+    "originalWidth": 1000,
+    "originalHeight": 2000
+  },
+  {
+    "title": "AI Fusion Amaravati — Guest Standee",
+    "category": "Event Production",
+    "project": "AI Fusion Amaravati 26",
+    "src": "/archive/graphics/075-ai-fusion-amaravati-guest-standee.webp",
+    "width": 1800,
+    "height": 1350,
+    "originalWidth": 4000,
+    "originalHeight": 3000
+  },
+  {
+    "title": "AI Fusion Amaravati — Agenda",
+    "category": "Event Production",
+    "project": "AI Fusion Amaravati 26",
+    "src": "/archive/graphics/076-ai-fusion-amaravati-agenda.webp",
+    "width": 1800,
+    "height": 1350,
+    "originalWidth": 4000,
+    "originalHeight": 3000
+  },
+  {
+    "title": "AI Fusion Kakinada — Sponsor Backdrop",
+    "category": "Event Production",
+    "project": "AI Fusion Kakinada 26",
+    "src": "/archive/graphics/079-ai-fusion-kakinada-sponsor-backdrop.webp",
+    "width": 1800,
+    "height": 1200,
+    "originalWidth": 3600,
+    "originalHeight": 2400
+  },
+  {
+    "title": "AI Fusion Kakinada — Stage Front",
+    "category": "Event Production",
+    "project": "AI Fusion Kakinada 26",
+    "src": "/archive/graphics/080-ai-fusion-kakinada-stage-front.webp",
+    "width": 1800,
+    "height": 900,
+    "originalWidth": 3000,
+    "originalHeight": 1500
+  },
+  {
+    "title": "AP Digital Technology Summit — VIP Backdrop",
+    "category": "Event Production",
+    "project": "APDTS 26",
+    "src": "/archive/graphics/083-ap-digital-technology-summit-vip-backdrop.webp",
+    "width": 1800,
+    "height": 1029,
+    "originalWidth": 7000,
+    "originalHeight": 4000
+  },
+  {
+    "title": "IoT Summit — Podium",
+    "category": "Event Production",
+    "project": "IoT Summit 26",
+    "src": "/archive/graphics/084-iot-summit-podium.webp",
+    "width": 900,
+    "height": 1800,
+    "originalWidth": 1000,
+    "originalHeight": 2000
+  },
+  {
+    "title": "IoT Summit — Sponsor Wall",
+    "category": "Event Production",
+    "project": "IoT Summit 26",
+    "src": "/archive/graphics/085-iot-summit-sponsor-wall.webp",
+    "width": 1800,
+    "height": 1800,
+    "originalWidth": 6000,
+    "originalHeight": 6000
+  },
+  {
+    "id": "idsps-semicon-expo",
+    "title": "IEEE IDSPS — SEMICON India exhibitor poster",
+    "category": "Posters",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Exhibitor campaign artwork with a booth preview.",
+    "src": "/archive/graphics/idsps-semicon-expo.webp",
+    "width": 1850,
+    "height": 1234
+  },
+  {
+    "id": "iot-summit-memento",
+    "title": "IoT Summit 2026 — Speaker memento artwork",
+    "category": "Event Production",
+    "project": "IoT Summit 2026",
+    "caption": "Artwork for the speaker recognition memento.",
+    "src": "/archive/graphics/iot-summit-memento.webp",
+    "width": 1079,
+    "height": 1850
+  },
+  {
+    "id": "apdti-network-brochure",
+    "title": "APDTI Network — Membership Brochure",
+    "category": "Brochures",
+    "project": "APDTI Network",
+    "src": "/archive/brochures/apdti-network-brochure/page-01.webp",
+    "width": 1249,
+    "height": 1760,
+    "brochureId": "apdti-network-brochure"
+  },
+  {
+    "id": "amaravati-social-banner",
+    "title": "AI Fusion Amaravati 2026 — Social banner",
+    "category": "Banners",
+    "project": "AI Fusion Amaravati 2026",
+    "caption": "Wide-format social campaign artwork for the Amaravati summit.",
+    "src": "/archive/graphics/amaravati-social-banner.webp",
+    "width": 1850,
+    "height": 616
+  },
+  {
+    "id": "ap-innovators-awards",
+    "title": "AP Innovators Summit — Awards campaign",
+    "category": "Flyers",
+    "project": "AP Digital Technology Summit 2026",
+    "caption": "Awards campaign flyer for the AP Innovators Summit.",
+    "src": "/archive/graphics/ap-innovators-awards.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "idsps-paper-submission",
+    "title": "IEEE IDSPS — Call for papers",
+    "category": "Flyers",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Flyer for the conference paper submission campaign.",
+    "src": "/archive/graphics/idsps-paper-submission.webp",
+    "width": 1205,
+    "height": 1850
+  },
+  {
+    "id": "apdts26-stage-program",
+    "title": "APDTS 2026 — Two-day agenda standee",
+    "category": "Event Production",
+    "project": "AP Digital Technology Summit 2026",
+    "caption": "Two-day schedule layout designed for a large-format venue standee.",
+    "src": "/archive/graphics/apdts26-stage-program.webp",
+    "width": 1850,
+    "height": 1850
+  },
+  {
+    "id": "nkiits-profile-interior",
+    "title": "NKIITS — Corporate Profile",
+    "category": "Brochures",
+    "project": "nkiits",
+    "src": "/archive/brochures/nkiits-profile-interior/page-01.webp",
+    "width": 1760,
+    "height": 991,
+    "brochureId": "nkiits-profile-interior"
+  },
+  {
+    "id": "nimaisoft-automation-banner",
+    "title": "Nimaisoft — Automation and integration banner",
+    "category": "Banners",
+    "project": "Nimaisoft",
+    "caption": "Website campaign graphic for automation and enterprise integration.",
+    "src": "/archive/graphics/nimaisoft-automation-banner.webp",
+    "width": 1850,
+    "height": 814
+  },
+  {
+    "id": "amaravati-registration-flyer",
+    "title": "AI Fusion Amaravati 2026 — Registration flyer",
+    "category": "Flyers",
+    "project": "AI Fusion Amaravati 2026",
+    "caption": "Registration launch creative for the Amaravati summit.",
+    "src": "/archive/graphics/amaravati-registration-flyer.webp",
+    "width": 1308,
+    "height": 1850
+  },
+  {
+    "id": "deepforge-technology-banner",
+    "title": "DeepForge — Engineering the Next Frontier",
+    "category": "Banners",
+    "project": "DeepForge",
+    "caption": "Wide social cover for the computing hardware brand.",
+    "src": "/archive/graphics/deepforge-technology-banner.webp",
+    "width": 1850,
+    "height": 616
+  },
+  {
+    "id": "amaravati-awards-poster",
+    "title": "AI Fusion Amaravati 2026 — Awards poster",
+    "category": "Posters",
+    "project": "AI Fusion Amaravati 2026",
+    "caption": "Creative for the summit’s awards program.",
+    "src": "/archive/graphics/amaravati-awards-poster.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "aifkkd26-guide-cover",
+    "title": "AI Fusion Kakinada 2026 — Event Booklet",
+    "category": "Brochures",
+    "project": "AI Fusion Kakinada 2026",
+    "src": "/archive/brochures/aifkkd26-guide-cover/page-01.webp",
+    "width": 1255,
+    "height": 1760,
+    "brochureId": "aifkkd26-guide-cover"
+  },
+  {
+    "id": "aifkkd25-outdoor-hoarding",
+    "title": "AI Fusion Kakinada 2025 — Outdoor hoarding",
+    "category": "Event Production",
+    "project": "AI Fusion Kakinada 2025",
+    "caption": "Large roadside promotion designed at a 40 by 15 foot ratio.",
+    "src": "/archive/graphics/aifkkd25-outdoor-hoarding.webp",
+    "width": 1850,
+    "height": 694
+  },
+  {
+    "id": "fusion25-event-invitation",
+    "title": "Fusion AI Summit 2025 — Event invitation",
+    "category": "Flyers",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Printed invitation artwork for the first Fusion AI Summit.",
+    "src": "/archive/graphics/fusion25-event-invitation.webp",
+    "width": 1308,
+    "height": 1850
+  },
+  {
+    "id": "idsps-glass-chiplet",
+    "title": "IEEE IDSPS — Glass chiplet packaging",
+    "category": "Posters",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Technical poster explaining 3D glass chiplet packaging.",
+    "src": "/archive/graphics/idsps-glass-chiplet.webp",
+    "width": 1131,
+    "height": 1850
+  },
+  {
+    "id": "iot-summit-technology-poster",
+    "title": "IoT Summit 2026 — Technology poster",
+    "category": "Posters",
+    "project": "IoT Summit 2026",
+    "caption": "Campaign poster introducing the summit’s technology topics.",
+    "src": "/archive/graphics/iot-summit-technology-poster.webp",
+    "width": 1308,
+    "height": 1850
+  },
+  {
+    "id": "apdts26-swag-bag",
+    "title": "APDTS 2026 — Delegate bag artwork",
+    "category": "Event Production",
+    "project": "AP Digital Technology Summit 2026",
+    "caption": "Artwork for a printed delegate bag.",
+    "src": "/archive/graphics/apdts26-swag-bag.webp",
+    "width": 1387,
+    "height": 1850
+  },
+  {
+    "id": "fusion25-brochure-cover",
+    "title": "Fusion AI Summit 2025 — Summit Brochure",
+    "category": "Brochures",
+    "project": "Fusion AI Summit 2025",
+    "src": "/archive/brochures/fusion25-brochure-cover/page-01.webp",
+    "width": 1249,
+    "height": 1760,
+    "brochureId": "fusion25-brochure-cover"
+  },
+  {
+    "title": "APDTI Network — Brochure mockup",
+    "category": "Mockups",
+    "project": "APDTI Network",
+    "treatment": "AI mockup",
+    "id": "apdtin-brochure-table",
+    "src": "/archive/presentation/apdtin-brochure-table.webp",
+    "width": 1536,
+    "height": 1024,
+    "caption": "Illustrative print mockup using the original APDTI Network brochure cover.",
+    "brochureId": "apdti-network-brochure"
+  },
+  {
+    "title": "IEEE IDSPS — Semiconductor campaign concept",
+    "category": "Posters",
+    "project": "IEEE IDSPS 2026",
+    "treatment": "AI concept",
+    "id": "idsps-silicon-campaign",
+    "src": "/archive/presentation/idsps-silicon-campaign.webp",
+    "width": 1122,
+    "height": 1402,
+    "caption": "Alternate campaign poster inspired by the original IEEE IDSPS conference artwork."
+  },
+  {
+    "title": "Precious Donor — Fundraising flyer concept",
+    "category": "Flyers",
+    "project": "Precious Donor",
+    "treatment": "AI concept",
+    "id": "precious-donor-campaign-study",
+    "src": "/archive/presentation/precious-donor-campaign-study.webp",
+    "width": 1122,
+    "height": 1402,
+    "caption": "Alternate nonprofit CRM flyer based on the original Precious Donor brand and campaign."
+  },
+  {
+    "title": "Naipunya Andhra — Talent campaign concept",
+    "category": "Banners",
+    "project": "Naipunya",
+    "treatment": "AI concept",
+    "id": "naipunya-talent-banner",
+    "src": "/archive/presentation/naipunya-talent-banner.webp",
+    "width": 1900,
+    "height": 760,
+    "caption": "Alternate talent campaign banner inspired by the original Naipunya Andhra artwork."
+  },
+  {
+    "id": "talentap-brochure-original",
+    "title": "TalentAP — Program Brochure",
+    "category": "Brochures",
+    "project": "TalentAP",
+    "brochureId": "talentap-brochure-original",
+    "src": "/archive/brochures/talentap-brochure-original/page-01.webp",
+    "width": 1268,
+    "height": 1760
+  },
+  {
+    "id": "apdts-apis-brochure",
+    "title": "APDTS & AP Innovators Summit — Joint Brochure",
+    "category": "Brochures",
+    "project": "AP Digital Technology Summit",
+    "brochureId": "apdts-apis-brochure",
+    "src": "/archive/brochures/apdts-apis-brochure/page-01.webp",
+    "width": 1245,
+    "height": 1760
+  },
+  {
+    "id": "apdts25-event-booklet",
+    "title": "APDTS 2025 — Event Booklet",
+    "category": "Brochures",
+    "project": "AP Digital Technology Summit 2025",
+    "brochureId": "apdts25-event-booklet",
+    "src": "/archive/brochures/apdts25-event-booklet/page-01.webp",
+    "width": 1245,
+    "height": 1760
+  },
+  {
+    "id": "phytec-workshop-banner",
+    "title": "Phytec FutureTech — Workshop backdrop",
+    "category": "Event Production",
+    "project": "Phytec FutureTech Workshop",
+    "caption": "Welcome backdrop for the Emerging IIoT Trends and Innovations workshop.",
+    "src": "/archive/graphics/phytec-workshop-banner.webp",
+    "width": 1850,
+    "height": 925
+  },
+  {
+    "id": "apdts-cloud-native-flyer",
+    "title": "APDTS 2026 — Cloud-native applications",
+    "category": "Flyers",
+    "project": "AP Digital Technology Summit",
+    "caption": "Session flyer pairing the summit identity with a circuit-themed illustration.",
+    "src": "/archive/graphics/apdts-cloud-native-flyer.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "nimaisoft-edge-intelligence",
+    "title": "Nimaisoft — IoT & Edge Intelligence",
+    "category": "Banners",
+    "project": "Nimaisoft",
+    "caption": "Website banner for Nimaisoft’s IoT and edge intelligence services.",
+    "src": "/archive/graphics/nimaisoft-edge-intelligence.webp",
+    "width": 1850,
+    "height": 786
+  },
+  {
+    "id": "kakinada-industry-partnership",
+    "title": "AI Fusion Kakinada 2025 — Industry partnership",
+    "category": "Banners",
+    "project": "AI Fusion Kakinada 2025",
+    "caption": "Wide-format partnership announcement combining event photography with the summit campaign.",
+    "src": "/archive/graphics/kakinada-industry-partnership.webp",
+    "width": 1850,
+    "height": 983
+  },
+  {
+    "id": "kakinada-guest-standee",
+    "title": "AI Fusion Kakinada 2026 — Guest standee",
+    "category": "Event Production",
+    "project": "AI Fusion Kakinada 2026",
+    "caption": "Guest lineup for a venue display, designed to read at a distance.",
+    "src": "/archive/graphics/kakinada-guest-standee.webp",
+    "width": 1850,
+    "height": 1850
+  },
+  {
+    "id": "fusion25-ai-awards",
+    "title": "Fusion AI Summit 2025 — AI Fusion Awards",
+    "category": "Flyers",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Awards campaign flyer for the first Fusion AI Summit.",
+    "src": "/archive/graphics/fusion25-ai-awards.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "fusion25-social-launch-banner",
+    "title": "Fusion AI Summit 2025 — Launch banner",
+    "category": "Banners",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Wide-format launch artwork combining the summit identity, AI imagery, and an event audience.",
+    "src": "/archive/graphics/fusion25-social-launch-banner.webp",
+    "width": 1850,
+    "height": 616
+  },
+  {
+    "id": "idsps-conference-welcome",
+    "title": "IEEE IDSPS — Conference welcome",
+    "category": "Flyers",
+    "project": "IEEE IDSPS",
+    "caption": "Welcome artwork for the fourth IDSPS conference.",
+    "src": "/archive/graphics/idsps-conference-welcome.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "apdts26-venue-entry",
+    "title": "APDTS 2026 — Venue entrance arch",
+    "category": "Event Production",
+    "project": "AP Digital Technology Summit",
+    "caption": "Roadside entrance graphics that bring the two summit identities together.",
+    "src": "/archive/graphics/apdts26-venue-entry.webp",
+    "width": 1850,
+    "height": 278
+  },
+  {
+    "id": "apdts-pitch-and-partner",
+    "title": "AP Innovators Summit — Pitch & Partner",
+    "category": "Flyers",
+    "project": "AP Innovators Summit",
+    "caption": "Campaign flyer inviting startups to pitch and connect with partners.",
+    "src": "/archive/graphics/apdts-pitch-and-partner.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
+    "id": "iot26-student-credential",
+    "title": "IoT Summit 2026 — Student badge",
+    "category": "Print Mockups",
+    "project": "IoT Summit 2026",
+    "caption": "Student credential artwork shown as a printed pass.",
+    "src": "/archive/print-mockups/iot26-student-credential.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "amaravati-startup-award",
+    "title": "AI Fusion Amaravati 2026 — Startup awards",
+    "category": "Print Mockups",
+    "project": "AI Fusion Amaravati 2026",
+    "caption": "Winner and runner-up treatments from the original awards production files.",
+    "src": "/archive/print-mockups/amaravati-startup-award.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "fusion25-speaker-crystal",
+    "title": "Fusion AI Summit 2025 — Speaker memento",
+    "category": "Print Mockups",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Engraved crystal speaker memento from the original award presentation.",
+    "src": "/archive/print-mockups/fusion25-speaker-crystal.webp",
+    "width": 1500,
+    "height": 1000
+  },
+  {
+    "id": "fusion25-delegate-tote",
+    "title": "Fusion AI Summit 2025 — Delegate tote",
+    "category": "Print Mockups",
+    "project": "Fusion AI Summit 2025",
+    "caption": "Front and sponsor-side artwork presented on a pair of event bags.",
+    "src": "/archive/print-mockups/fusion25-delegate-tote.webp",
+    "width": 1500,
+    "height": 1000
+  }
+]
