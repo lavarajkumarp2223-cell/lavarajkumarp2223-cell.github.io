@@ -1,6 +1,6 @@
 :HL["/_next/static/css/23aa90536f1ea97b.css","style"]
-:HL["/_next/static/css/8f9999642228d3c5.css","style"]
+:HL["/_next/static/css/e59680886112f0dd.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"brand-worlds","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
-0:{"b":"w8tusVqaLUWImAbQ5Hfdw","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"0I-CV-4I-NEx89inxv_LB","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

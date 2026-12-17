@@ -10,6 +10,16 @@
     "height": 1748
   },
   {
+    "id": "idsps26-hospitality",
+    "title": "IEEE IDSPS — Registration & hospitality",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "A silicon wafer rises from the shoreline of Visakhapatnam on the registration backdrop.",
+    "src": "/archive/graphics/idsps26-hospitality.webp",
+    "width": 2000,
+    "height": 1684
+  },
+  {
     "id": "ieee-idsps-conference-poster",
     "title": "IEEE IDSPS — Conference campaign poster",
     "category": "Posters",
@@ -28,6 +38,16 @@
     "src": "/archive/graphics/naipunya-brand-banner.webp",
     "width": 1850,
     "height": 616
+  },
+  {
+    "id": "idsps26-systems",
+    "title": "IEEE IDSPS — From Semiconductors to Systems",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "An eight-foot square display connects each layer of the chip stack to a conference topic.",
+    "src": "/archive/graphics/idsps26-systems.webp",
+    "width": 2000,
+    "height": 2000
   },
   {
     "id": "talent-ap-hackathon-photo-booth",
@@ -58,6 +78,16 @@
     "src": "/archive/graphics/talent-ap-ai-circle.webp",
     "width": 1024,
     "height": 1560
+  },
+  {
+    "id": "idsps26-paper-award",
+    "title": "IEEE IDSPS — Technical paper award",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "An angled gold edge frames the presenter’s name and technical session on the recognition award.",
+    "src": "/archive/graphics/idsps26-paper-award.webp",
+    "width": 958,
+    "height": 1642
   },
   {
     "id": "ai-impact-summit",
@@ -98,6 +128,16 @@
     "src": "/archive/graphics/idsps-industry-consortium-banner.webp",
     "width": 1850,
     "height": 769
+  },
+  {
+    "id": "idsps26-speaker-desk",
+    "title": "IEEE IDSPS — Speaker registration",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "The speaker desk uses a separated chip stack and cool silver lettering to distinguish it from the hospitality desk.",
+    "src": "/archive/graphics/idsps26-speaker-desk.webp",
+    "width": 2000,
+    "height": 1684
   },
   {
     "id": "fusion25-teaser-campaign",
@@ -150,6 +190,16 @@
     "height": 1000
   },
   {
+    "id": "idsps26-eight-technologies",
+    "title": "IEEE IDSPS — Eight packaging technologies",
+    "category": "Posters",
+    "project": "IEEE IDSPS 2026",
+    "caption": "An exploded package diagram connects eight semiconductor technologies in one poster.",
+    "src": "/archive/graphics/idsps26-eight-technologies.webp",
+    "width": 1240,
+    "height": 1748
+  },
+  {
     "id": "apdts-innovation-summits",
     "title": "APDTS 2026 — Joint summit announcement",
     "category": "Posters",
@@ -188,6 +238,16 @@
     "src": "/archive/print-mockups/fusion-event-scribble-pads.webp",
     "width": 1500,
     "height": 1000
+  },
+  {
+    "id": "idsps26-india",
+    "title": "IEEE IDSPS — India’s semiconductor industry",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Left panel of the conference stall, with a wafer, a factory and a circuit map of India.",
+    "src": "/archive/graphics/idsps26-india.webp",
+    "width": 1705,
+    "height": 2200
   },
   {
     "id": "ftakeoff-joy-of-taste",
@@ -233,6 +293,16 @@
     "height": 1000
   },
   {
+    "id": "idsps26-global",
+    "title": "IEEE IDSPS — Global Minds, Shared Vision",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "The companion panel uses a single processor and a gold light trail to draw the eye across the stall.",
+    "src": "/archive/graphics/idsps26-global.webp",
+    "width": 1705,
+    "height": 2200
+  },
+  {
     "id": "ftakeoff-shiner",
     "title": "Ftakeoff — 7-Shiner product poster",
     "category": "Posters",
@@ -275,6 +345,16 @@
     "height": 1402,
     "treatment": "AI concept",
     "caption": "Botanical product flyer concept for the Tulasi Enhancer variant."
+  },
+  {
+    "id": "idsps26-delegate-bag",
+    "title": "IEEE IDSPS — Delegate bag",
+    "category": "Event Production",
+    "project": "IEEE IDSPS 2026",
+    "caption": "Front artwork for the conference bag, with the coastal skyline above a circuit board.",
+    "src": "/archive/graphics/idsps26-delegate-bag.webp",
+    "width": 1600,
+    "height": 2200
   },
   {
     "id": "apdts-concourse",
