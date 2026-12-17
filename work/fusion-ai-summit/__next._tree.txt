@@ -1,6 +1,6 @@
 :HL["/_next/static/css/23aa90536f1ea97b.css","style"]
-:HL["/_next/static/css/efa3f9504310c231.css","style"]
+:HL["/_next/static/css/f40bdb1848836880.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"fusion-ai-summit","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
-0:{"b":"fs34JMATv5UjLixa84mt8","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"G37Y8FnLBpXfxBPIB6AAb","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
